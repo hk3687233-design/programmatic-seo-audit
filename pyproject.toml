@@ -7,7 +7,7 @@ name = "programmatic-seo-audit"
 version = "0.1.0"
 description = "Audit programmatic and tool-site pages for the SEO issues that quietly kill indexing. Zero dependencies."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Abdul Hannan" }]
 keywords = ["seo", "programmatic-seo", "sitemap", "audit", "cli", "static-site"]
