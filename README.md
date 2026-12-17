@@ -21,8 +21,10 @@ runner, a cheap VPS — with nothing to install and no API keys.
 ## Install
 
 ```bash
-pip install programmatic-seo-audit
+pip install git+https://github.com/hk3687233-design/programmatic-seo-audit.git
 ```
+
+(PyPI release coming soon.)
 
 Or run it straight from a clone, no install needed:
 
