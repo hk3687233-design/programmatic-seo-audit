@@ -18,4 +18,4 @@ uses [Semantic Versioning](https://semver.org/).
 - Site checks: `robots.txt` presence, `Sitemap:` declaration, whole-site
   disallow detection, sitemap file presence in build folders.
 - Text, JSON, and Markdown reports; `--fail-under` CI gate; 0–100 score.
-- Zero third-party dependencies (Python 3.9+ standard library only).
+- Zero third-party dependencies (Python 3.10+ standard library only).
