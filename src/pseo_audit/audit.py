@@ -1,7 +1,7 @@
 """Core auditing logic for programmatic-seo-audit.
 
 Zero third-party dependencies: everything here runs on the Python standard
-library so the tool works anywhere Python 3.9+ does, including CI runners
+library so the tool works anywhere Python 3.10+ does, including CI runners
 with no network access for package installs.
 """
 
