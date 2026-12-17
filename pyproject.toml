@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "programmatic-seo-audit"
+version = "0.1.0"
+description = "Audit programmatic and tool-site pages for the SEO issues that quietly kill indexing. Zero dependencies."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Abdul Hannan" }]
+keywords = ["seo", "programmatic-seo", "sitemap", "audit", "cli", "static-site"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Internet :: WWW/HTTP :: Site Management",
+]
+
+[project.scripts]
+pseo-audit = "pseo_audit.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/hk3687233-design/programmatic-seo-audit"
+Issues = "https://github.com/hk3687233-design/programmatic-seo-audit/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
